@@ -15,5 +15,5 @@ services:
     runtime: nvidia
     tty: true
     volumes:
-      - ../../scripts:${DOCKER_WORKDIR}/scripts
+      - ../..:${DOCKER_WORKDIR}
       - ${HOST_DATA_DIR}:${DOCKER_DATA_DIR}
